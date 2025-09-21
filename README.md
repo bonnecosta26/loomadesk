@@ -69,3 +69,4 @@ Swap logos or visuals by replacing the assets in `public/logos/`, `public/about/
 - Tailwind focus styles and semantic headings support accessibility out of the box.
 - An analytics hook is left as a comment in `app/layout.tsx`; connect your provider when ready.
 - Sitemap and robots directives are generated automatically via `app/sitemap.ts` and `app/robots.ts`.
+# loomadesk
