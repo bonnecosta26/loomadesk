@@ -1,0 +1,44 @@
+﻿<template>
+  <section class="relative overflow-hidden rounded-3xl border border-slate-200/70 bg-white/80 p-8 shadow-sm transition dark:border-slate-800/60 dark:bg-slate-900/80">
+    <div class="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-br from-emerald-500/8 via-transparent to-blue-500/8" />
+    <div class="flex flex-col items-center gap-6">
+      <p class="inline-flex items-center gap-2 rounded-full border border-slate-200/70 bg-white/70 px-4 py-1 text-xs font-semibold uppercase tracking-[0.28em] text-slate-600 dark:border-slate-700 dark:bg-slate-900/60 dark:text-slate-300">
+        Trusted by realtors in {{ city }}
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-10 opacity-80">
+        <img
+          v-for="logo in logos"
+          :key="logo.alt"
+          :src="logo.src"
+          :alt="logo.alt"
+          class="h-10 w-auto object-contain brightness-95 grayscale transition hover:grayscale-0"
+        />
+      </div>
+      <div class="grid gap-3 rounded-2xl border border-emerald-500/20 bg-emerald-500/10 px-6 py-4 text-sm text-emerald-700 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-200 sm:grid-cols-3">
+        <p v-for="result in results" :key="result" class="flex items-center justify-center gap-2 text-center font-semibold">
+          <span aria-hidden class="h-1.5 w-1.5 rounded-full bg-emerald-500 dark:bg-emerald-300" />
+          {{ result }}
+        </p>
+      </div>
+    </div>
+  </section>
+</template>
+
+<script setup lang="ts">
+import { useLocalizedCity } from "~/composables/useLocalizedCity";
+
+const city = useLocalizedCity();
+
+const logos = [
+  { src: "/logos/ottawa-realty-group.svg", alt: "Ottawa Realty Group placeholder logo" },
+  { src: "/logos/capital-homes.svg", alt: "Capital Homes Collective placeholder logo" },
+  { src: "/logos/maple-estates.svg", alt: "Maple Estates placeholder logo" },
+  { src: "/logos/northern-key.svg", alt: "Northern Key Realty placeholder logo" },
+];
+
+const results = [
+  "Inbox to zero in 5 days",
+  "15+ listings prepped/mo",
+  "98% compliance checks",
+];
+</script>

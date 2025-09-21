@@ -1,0 +1,8 @@
+<svg width="640" height="400" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title>Property listing package preview</title>
+  <rect width="640" height="400" fill="#ecfeff" />
+  <rect x="60" y="50" width="240" height="300" fill="#fff" stroke="#bae6fd" stroke-width="4" rx="16" />
+  <rect x="340" y="90" width="220" height="140" fill="#38bdf8" rx="20" opacity="0.8" />
+  <rect x="320" y="250" width="260" height="90" fill="#fff" stroke="#bae6fd" stroke-width="3" rx="16" />
+  <text x="180" y="340" text-anchor="middle" font-size="22" fill="#0f172a" font-family="Arial, Helvetica, sans-serif">Listing Media Kit</text>
+</svg>

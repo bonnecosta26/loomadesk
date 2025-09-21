@@ -1,0 +1,14 @@
+import createMDX from "@next/mdx";
+
+const withMDX = createMDX({
+  extension: /\.mdx?$/,
+});
+
+const nextConfig = {
+  pageExtensions: ["ts", "tsx", "md", "mdx"],
+  eslint: {
+    dirs: ["app", "components", "lib", "content"],
+  },
+};
+
+export default withMDX(nextConfig);
